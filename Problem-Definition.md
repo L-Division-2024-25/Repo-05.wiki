@@ -9,3 +9,29 @@ Functions: The vending machine must be capable of finding all types of cash coin
 Constraints: The plan must stick to several limits, including a low budget to make prices doable. The total weight of the vending machine should not exceed 25 kg for ease of moving. The material must be rust-free to ensure long-term security, and the system should handle all cash coins. The machine must also be water-resistant to handle different weather situations.
 
 
+
+
+
+
+|Question                     |Answer                  |Objective  |Function|Constraint
+|-----------------------------|------------------------|-----------|--------|----------|
+|size of the vending machine  | 2X2X2                  |           |        | yes
+|space of the vending machine | 25kg                   |           |        | yes
+|shape                        | rectangular            |           |        | yes
+|low budget                   | yes                    | yes       |        |  
+|material                     | any but rust free      | yes       |        |  
+|weight                       | less than 25kg         |           |        | yes
+|esp microcontrolling         | yes                    |           | yes    |  
+|energy supply                | chargeable             | yes       |        |  
+|coin detector                | all currency coins     | yes       |        |  
+|touchscreen                  | yes                    | yes       |        |  
+|portable                     | yes                    | yes       |        |  
+|method of payment            | coins                  | yes       |        |  
+|touchscreen                  | yes                    | yes       |        |  
+|power supply                 | battery                | yes       |        |  
+|bill generation              | yes                    |           | yes    |  
+|machine should be digital    | yes                    | yes       |        |  
+|online or offline            | both                   | yes       |        |  
+|types of items               | chocolates,coldrinks   |           |        | yes
+|method of restore            | manual                 | yes       |        |  
+|water resistance             | yes                    | yes       |        |  
