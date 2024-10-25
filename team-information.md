@@ -1,4 +1,4 @@
-|sl no.  |roll no    |Name               |USN                 |email id                       |phone number 
+|Sl no.  |Roll no    |Name               |USN                 |Email id                       |Phone number 
 |--------|-----------|-------------------|--------------------|-------------------------------|------------|
 |01      |1222       | Pratham Hariwal   |01FE24BEC112        |01fe24bec112@kletech.ac.in     |9242456863
 |02      |1264       | Suhas Ugalat      |01fe24bec043        |01fe24bec043@kletech.ac.in     |9448874152
