@@ -1,16 +1,16 @@
 
-TEAM5 | Functions from User Perspective                    | Functions from Designer perspective
-|-----|----|-----------------------------------------------|-----------------------------------------------------------------
-1     | it should dispence items                           | the machine should dispense one item at once
-2     | it should generate bill                            | machine should sense the coin input
-3     | it should be eco friendly with no noise            | it should count the number of items
-4     | it should offer online payments                    | it should sense the items when dispensed
-5     | should offer multiple orders                       | machine should dispense different items for different currency  
-6     | customer should be able to cancel the transactions | machine should sense different prices or different items
-7     |                                                    | machine should add all the prices as per items dispensed by user
-8     |                                                    | machine should print bill
-9     |                                                    | machine should send the bill online or via SMS
-10    |                                                    | machine should display QR code for online transactions
-11    |                                                    | machine should display available items and sold out items
-12    |                                                    | machine should show information about the products
-13    |                                                    | it should be one time payment
+|TEAM5 | Functions from User Perspective                    | Functions from Designer perspective
+|------|----|-----------------------------------------------|-----------------------------------------------------------------
+|1     | it should dispence items                           | the machine should dispense one item at once
+|2     | it should generate bill                            | machine should sense the coin input
+|3     | it should be eco friendly with no noise            | it should count the number of items
+|4     | it should offer online payments                    | it should sense the items when dispensed
+|5     | should offer multiple orders                       | machine should dispense different items for different currency  
+|6     | customer should be able to cancel the transactions | machine should sense different prices or different items
+|7     |                                                    | machine should add all the prices as per items dispensed by user
+|8     |                                                    | machine should print bill
+|9     |                                                    | machine should send the bill online or via SMS
+|10    |                                                    | machine should display QR code for online transactions
+|11    |                                                    | machine should display available items and sold out items
+|12    |                                                    | machine should show information about the products
+|13    |                                                    | it should be one time payment
