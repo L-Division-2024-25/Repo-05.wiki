@@ -19,10 +19,12 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 
-|1 | coin insert | manual | online | touchscreen | card reader
-|2 | token genration | manual | online | recipt method | otp through sms|
-|3 | selection of items | button | touchscreen | through mobile | voice|
-|4 | source of power | battery | DC current supply | solar power | AC current supply|
-|5 | coin detection | sensors | weight | slots | magnetic detection|
-|6 | dispenseing items | conveyor | roll | push | claw|
+|Serialno|Subfuntions       |Means1   |Means2             |Meams3         |Means4             |
+---------------------------------------------------------------------------------------------------
+|1       |coin insert       | manual  | online            | touchscreen   | card reader       |
+|2       |token genration   | manual  | online            | recipt method | otp through sms   |
+|3       |selection of items| button  | touchscreen       | through mobile| voice             |
+|4       |source of power   | battery | DC current supply | solar power   | AC current supply |
+|5       |coin detection    | sensors | weight            | slots         | magnetic detection|
+|6       |dispenseing items | conveyor| roll              | push          | claw              |
   
