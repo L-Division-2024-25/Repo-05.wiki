@@ -27,4 +27,32 @@
 |4       |source of power   | battery | DC current supply | solar power   | AC current supply |
 |5       |coin detection    | sensors | weight            | slots         | magnetic detection|
 |6       |dispenseing items | conveyor| roll              | push          | claw              |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| Serial No. | Subfunctions           | Concept 1         | Concept 2           | Concept 3          | Concept 4       |
+|------------|-------------------------|-------------------|---------------------|--------------------|-----------------|
+| 1          | INPUT SYSTEM            | Touchscreen       | Manual              | Online             | Card            |
+| 2          | TOKEN GENERATION        | Online            | Paper Method        | Manual             | OTP             |
+| 3          | SELECTION OF ITEMS      | Voice             | Touching the Screen | Mobile             | Button          |
+| 4          | SOURCE OF POWER         | Solar Power       | DC Supply           | Battery            | AC Supply       |
+| 5          | COIN DETECTION          | Slots             | Weight              | Magnet             | Sensors         |
+| 6          | DISPENSING ITEMS        | Push              | Roll                | Picking by Claw    | Conveyor        |
+
   
