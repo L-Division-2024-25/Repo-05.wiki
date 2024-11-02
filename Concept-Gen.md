@@ -19,8 +19,8 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 
-|Serialno|Subfuntions       |Means1   |Means2             |Meams3         |Means4             |
----------------------------------------------------------------------------------------------------
+|Serialno|Subfuntions       |Means1   |Means2             |Means3         |Means4             |
+|--------|------------------|---------|-------------------|---------------|-------------------|
 |1       |coin insert       | manual  | online            | touchscreen   | card reader       |
 |2       |token genration   | manual  | online            | recipt method | otp through sms   |
 |3       |selection of items| button  | touchscreen       | through mobile| voice             |
