@@ -1,7 +1,7 @@
 
 |TEAM5 | Functions from User Perspective                    | Functions from Designer perspective
 |------|----------------------------------------------------|-----------------------------------------------------------------
-|1     | it should dispence items                           | the machine should dispense one item at once
+|1     | it should dispense items                           | the machine should dispense one item at once
 |2     | it should generate bill                            | machine should sense the coin input
 |3     | it should be eco friendly with no noise            | it should count the number of items
 |4     | it should offer online payments                    | it should sense the items when dispensed
