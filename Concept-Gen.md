@@ -55,15 +55,9 @@
 | 5          | COIN DETECTION          | Slots             | Weight              | Magnet             | Sensors         |
 | 6          | DISPENSING ITEMS        | Push              | Roll                | Picking by Claw    | Conveyor        |
 
-  
 
 
-| Serial No. | Subfunctions       | Means 1                             | Means 2                             | Means 3                            | Means 4                        |
-|------------|--------------------|-------------------------------------|-------------------------------------|------------------------------------|---------------------------------|
-| 1          | coin insert        | ![Manual](images/manual.png)        | ![Online](images/online.png)        | ![Touchscreen](images/touchscreen.png) | ![Card Reader](images/card_reader.png) |
-| 2          | token generation   | ![Manual](images/token_manual.png)  | ![Online](images/token_online.png)  | ![Receipt Method](images/receipt.png) | ![OTP through SMS](images/otp_sms.png) |
-| 3          | selection of items | ![Button](images/button.png)        | ![Touchscreen](images/touchscreen2.png) | ![Through Mobile](images/mobile.png) | ![Voice](images/voice.png)      |
-| 4          | source of power    | ![Battery](images/battery.png)      | ![DC Supply](images/dc_supply.png)  | ![Solar Power](images/solar.png)   | ![AC Supply](images/ac_supply.png) |
-| 5          | coin detection     | ![Sensors](images/sensors.png)      | ![Weight](images/weight.png)        | ![Slots](images/slots.png)         | ![Magnetic Detection](images/magnetic.png) |
-| 6          | dispensing items   | ![Conveyor](images/conveyor.png)    | ![Roll](images/roll.png)            | ![Push](images/push.png)           | ![Claw](images/claw.png)         |
+
+<img width="860" alt="image" src="https://github.com/user-attachments/assets/b2df3259-9488-4589-89bf-3a4dd0839d7a">
+
 
