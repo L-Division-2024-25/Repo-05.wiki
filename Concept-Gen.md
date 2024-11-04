@@ -21,7 +21,9 @@
 
 |Serialno|Subfuntions       |Means1   |Means2             |Means3         |Means4             |
 |--------|------------------|---------|-------------------|---------------|-------------------|
-|1       |coin insert       | manual  | online            | touchscreen   | card reader       |
+|1       |coin insert 
+<img width="286" alt="image" src="https://github.com/user-attachments/assets/1b24241f-fc1e-438a-b192-5f05d53727ce">
+      | manual  | online            | touchscreen   | card reader       |
 |2       |token genration   | manual  | online            | recipt method | otp through sms   |
 |3       |selection of items| button  | touchscreen       | through mobile| voice             |
 |4       |source of power   | battery | DC current supply | solar power   | AC current supply |
