@@ -1,4 +1,4 @@
-
+**Activity 1**
 |TEAM5 | Functions from User Perspective                    | Functions from Designer perspective
 |------|----------------------------------------------------|-----------------------------------------------------------------
 |1     | it should dispense items                           | the machine should dispense one item at once
@@ -18,7 +18,7 @@
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------
-
+**Morphological Chart**
 |Serialno|Subfuntions       |Means1   |Means2             |Means3         |Means4             |
 |--------|------------------|---------|-------------------|---------------|-------------------|
 |1       |coin insert       |![image](https://github.com/user-attachments/assets/5db85989-78be-4b30-8534-8f282b47b810)manual| online            | touchscreen   | card reader       |
@@ -44,7 +44,7 @@
 
 
 
-
+**CONCEPT DESIGN**
 
 | Serial No. | Subfunctions           | Concept 1         | Concept 2           | Concept 3          | Concept 4       |
 |------------|-------------------------|-------------------|---------------------|--------------------|-----------------|
@@ -55,9 +55,9 @@
 | 5          | COIN DETECTION          | Slots             | Weight              | Magnet             | Sensors         |
 | 6          | DISPENSING ITEMS        | Push              | Roll                | Picking by Claw    | Conveyor        |
 
+---------------------------------------------------------------------------------------------------------------------------------------------------
 
-
+**Function Tree** 
 
 <img width="860" alt="image" src="https://github.com/user-attachments/assets/b2df3259-9488-4589-89bf-3a4dd0839d7a">
-
 
